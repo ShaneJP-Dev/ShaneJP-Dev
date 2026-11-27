@@ -1,71 +1,56 @@
-# Hey there! Shane 
+# Hi, I'm Shane
 
-Welcome to my profile! I'm a passionate developer who loves building elegant, scalable, efficient solutions. Whether it's crafting stunning websites, developing intuitive software, or exploring emerging technologies, I'm always up for a challenge.
+Full stack developer who builds AI into the way software gets made, not just into the products themselves.
 
----
+I'm the Managing Director of [SudoVault Software](https://sudovault.co.za), where we deliver Odoo implementations, custom web and mobile apps, and migrations that move legacy codebases onto modern stacks.
 
-## About Me
-- **Name**: Shane 
-- **Expertise**: Full-Stack Development, Software Engineering, Software Development
-- **Currently Exploring**: React Native, AI-driven applications, and improving user experiences  
-- **Passion**: Creating beautiful and functional solutions that simplify businesses and individuals' lives.
+## How I work
 
----
+AI is part of every stage of my workflow: planning, scaffolding, refactoring, testing and code review. I use Claude Code, Cursor, GitHub Copilot and ChatGPT like a fast junior team. They get clear specs, and every pull request still gets a proper review.
 
-## What I Do
-- **Web Development**: Building modern, responsive, and SEO-optimized websites.
-- **App Development**: Creating cross-platform mobile apps with React Native & Expo.
-- **Software Solutions**: Developing custom tools and applications tailored to unique needs.
+## Currently building
 
+- **MCP servers** that connect AI assistants to real systems and data
+- **An agent observability dashboard** (Next.js and Postgres) for watching AI coding agents work, with a validation layer that gates their decisions
+- **Claude Code agents** that automate business workflows like marketing content and scheduling
+- **Cross-platform mobile apps** with React Native and Expo
 
----
+## Tech stack
 
-## My Toolbox
-Here are some of the tools and technologies I work with:
+| Area | Tools |
+| --- | --- |
+| Languages | TypeScript, JavaScript, C#, PHP, Python, Java, SQL |
+| Frontend | React, Next.js, Vue.js, TanStack Query, Tailwind CSS, shadcn/ui |
+| Mobile | React Native, Expo |
+| Backend and data | Node.js, Prisma, PostgreSQL, Supabase, Neon, Convex, MongoDB, Firebase |
+| Cloud and DevOps | Google Cloud, Microsoft Azure, Vercel, GitHub Actions, GitLab CI/CD |
+| AI | Model Context Protocol (MCP), Claude Code, Cursor, GitHub Copilot, ChatGPT |
+| CMS and e-commerce | WordPress, WooCommerce, Shopify, Wix Studio |
 
-### Languages
-- JavaScript (TypeScript)  
-- Java
-- HTML5 & CSS3
-- C#
-- SQL
-- PostgreSQL
+## Featured projects
 
-### Frameworks & Libraries
-- React, Next.js, tanstack 
-- Tailwind CSS  
-- ShadCN UI  
-- Node.js  
+### [Musical](https://github.com/ShaneJP-Dev/dumbelton)
+A simpler take on Ableton for bands and worship teams. Upload a song's stems to see its structure, then practise, rearrange and perform it live with section pads, tempo and key changes, and MIDI or pedal control. Runs in the browser, with a small Python service for audio analysis.
 
-### Tools & Platforms
-- Git & GitHub  
-- MongoDB & Firebase
-- Supabase & Convex
-- WordPress @ Woocommerce
-- Wix Studio
-- Shopify  
+### [AI Podcast Clipper](https://github.com/ShaneJP-Dev/ai-podcast-clipper)
+Turns long podcast episodes into short clips for TikTok, Shorts and Reels using AI transcription and analysis.
 
----
+### [Farm Market Prices](https://github.com/ShaneJP-Dev/famer-pricing-market-south-africa)
+Next.js proof of concept that scrapes daily fresh produce prices from South African markets with Playwright and charts the price history.
 
-## Featured Projects
-### [Python Calculator with GUI](https://github.com/ShaneJP-Dev/Python_Calculator)
-*A simple calculator with a GUI*
-
-### [MP3 Player with Java](https://github.com/ShaneJP-Dev/MP3_Player)
-*A MP3 player that can play downloaded music from a text file*
+### [Event Ticket Scanner](https://github.com/ShaneJP-Dev/event-ticket-scanner)
+Full stack ticketing app built with Next.js, Prisma and PostgreSQL. Bulk CSV imports, a live dashboard and real-time QR check-in from any device camera.
 
 ### [AI Teacher Planner](https://github.com/ShaneJP-Dev/ai-teacher-planner)
-*An AI-driven app to simplify lesson planning for educators. Created with my team for our Hackathon project. Our end result was 3rd place*
+AI-driven lesson planning for educators. Built with my team at a hackathon, where we placed 3rd.
 
----
+### [TerraSense](https://github.com/ShaneJP-Dev/TerraSense)
+AI-powered agriculture assistant that gives farmers data-driven insights on crops and yields. Built with my team for a 2025 hackathon.
 
-## Let's Connect!
-I love collaborating on meaningful projects. Feel free to reach out if you want to work together or discuss technology. You can find me here:
+## Let's connect
 
-- **Email**: [shanejpelser.dev@gmail.com](mailto:shanejpelser.dev@gmail.com)  
-- **LinkedIn**: [linkedin.com/in/shane-pelser](https://www.linkedin.com/in/shane-pelser/) 
+Open to collaborating on interesting projects, especially where AI can speed up delivery.
 
----
-
-Thank you for visiting my profile! I look forward to building something amazing together. 🚀
-
+- Email: [shanejpelser.dev@gmail.com](mailto:shanejpelser.dev@gmail.com)
+- LinkedIn: [linkedin.com/in/shane-pelser](https://www.linkedin.com/in/shane-pelser/)
+- Company: [sudovault.co.za](https://sudovault.co.za)
